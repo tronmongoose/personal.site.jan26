@@ -3,11 +3,11 @@ import "./globals.css";
 import { content } from "@/content/content";
 
 export const metadata: Metadata = {
-  title: "Erik Huckle — Terminal Portfolio",
+  title: "Erik Huckle — Product Leader, Agent Builder",
   description: content.profile.tagline,
   metadataBase: new URL("https://www.erikhuckle.com"),
   openGraph: {
-    title: "Erik Huckle — Terminal Portfolio",
+    title: "Erik Huckle — Product Leader, Agent Builder",
     description: content.profile.tagline,
     url: "https://www.erikhuckle.com",
     siteName: "Erik Huckle Portfolio",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
         url: "/og.svg",
         width: 1200,
         height: 630,
-        alt: "Erik Huckle — Terminal Portfolio",
+        alt: "Erik Huckle — Product Leader, Agent Builder",
       },
     ],
     locale: "en_US",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Erik Huckle — Terminal Portfolio",
+    title: "Erik Huckle — Product Leader, Agent Builder",
     description: content.profile.tagline,
     images: ["/og.svg"],
     creator: "@erikhuckle",

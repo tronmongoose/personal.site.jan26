@@ -11,8 +11,8 @@ export default async function Home() {
 
         {/* Boot sequence */}
         <div className="mb-6 text-fg-dim text-xs">
-          <p>HUCKLE TERMINAL v1.0.0</p>
-          <p>Copyright (c) 2025 Erik Huckle</p>
+          <p>HUCKLE TERMINAL v2.0.0</p>
+          <p>Copyright (c) 2026 Erik Huckle</p>
           <p>Loading profile data... <span className="text-fg">OK</span></p>
           <p>Establishing connections... <span className="text-fg">OK</span></p>
           <p className="mt-2">Type &apos;help&apos; for available commands or click any [link]</p>
@@ -37,23 +37,28 @@ export default async function Home() {
 ║   ██║  ██║╚██████╔╝╚██████╗██║  ██╗███████╗███████╗          ║
 ║   ╚═╝  ╚═╝ ╚═════╝  ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝          ║
 ║                                                               ║
-║   Writer • Creator • Builder                                  ║
+║   Product Leader • Agent Builder • Writer                     ║
 ║                                                               ║
 ╚═══════════════════════════════════════════════════════════════╝
 `}
         </pre>
 
-        {/* Command prompt - Links */}
+        {/* Now */}
+        <section id="now" className="mb-8 scroll-mt-4">
+          <p className="text-muted mb-2">$ cat ./now.txt</p>
+          <div className="pl-4 space-y-1">
+            {content.now.map((line, index) => (
+              <p key={index}>
+                <span className="text-muted">&gt;</span> {line}
+              </p>
+            ))}
+          </div>
+        </section>
+
+        {/* Links */}
         <div className="mb-8">
           <p className="text-muted mb-2">$ ls -la ./links/</p>
           <div className="pl-4 space-y-1">
-            <p>
-              <span className="text-muted">drwxr-xr-x</span>{" "}
-              <a href={content.links.medium} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                [medium]
-              </a>{" "}
-              <span className="text-muted">-&gt; writing &amp; articles</span>
-            </p>
             <p>
               <span className="text-muted">drwxr-xr-x</span>{" "}
               <a href={content.links.linkedin} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
@@ -63,24 +68,24 @@ export default async function Home() {
             </p>
             <p>
               <span className="text-muted">drwxr-xr-x</span>{" "}
-              <a href={content.links.twitter} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                [twitter]
+              <a href={content.links.github} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                [github]
               </a>{" "}
-              <span className="text-muted">-&gt; @Beyourhuckberry</span>
+              <span className="text-muted">-&gt; tronmongoose</span>
             </p>
             <p>
               <span className="text-muted">drwxr-xr-x</span>{" "}
-              <a href={content.links.oncyber} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                [oncyber]
+              <a href={content.links.longliveagents} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                [longliveagents]
               </a>{" "}
-              <span className="text-muted">-&gt; 3D digital museum</span>
+              <span className="text-muted">-&gt; weekly agent-ops newsletter</span>
             </p>
             <p>
               <span className="text-muted">drwxr-xr-x</span>{" "}
-              <a href={content.links.seize} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                [6529]
+              <a href={content.links.medium} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                [medium]
               </a>{" "}
-              <span className="text-muted">-&gt; CryptoTron72 profile</span>
+              <span className="text-muted">-&gt; writing &amp; articles</span>
             </p>
             <p>
               <span className="text-muted">drwxr-xr-x</span>{" "}
@@ -89,6 +94,13 @@ export default async function Home() {
               </a>{" "}
               <span className="text-muted">-&gt; Erik Builds with AI</span>
             </p>
+            <p>
+              <span className="text-muted">drwxr-xr-x</span>{" "}
+              <a href={content.links.twitter} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                [twitter]
+              </a>{" "}
+              <span className="text-muted">-&gt; @Beyourhuckberry</span>
+            </p>
           </div>
         </div>
 
@@ -96,13 +108,43 @@ export default async function Home() {
         <div className="mb-8">
           <p className="text-muted mb-2">$ cat ./sections.txt</p>
           <div className="pl-4 flex flex-wrap gap-4">
-            <a href="/digest" className="hover:bg-highlight px-1">[0] weekly digest</a>
-            <a href="#writing" className="hover:bg-highlight px-1">[1] writing</a>
-            <a href="#linkedin" className="hover:bg-highlight px-1">[2] linkedin</a>
-            <a href="#tweets" className="hover:bg-highlight px-1">[3] tweets</a>
-            <a href="#museum" className="hover:bg-highlight px-1">[4] museum</a>
+            <a href="#projects" className="hover:bg-highlight px-1">[0] projects</a>
+            <a href="/digest" className="hover:bg-highlight px-1">[1] weekly digest</a>
+            <a href="#writing" className="hover:bg-highlight px-1">[2] writing</a>
+            <a href="#linkedin" className="hover:bg-highlight px-1">[3] linkedin</a>
+            <a href="#archive" className="hover:bg-highlight px-1">[4] archive</a>
           </div>
         </div>
+
+        <div className="border-t border-border my-8"></div>
+
+        {/* Projects Section */}
+        <section id="projects" className="mb-8 scroll-mt-4">
+          <p className="text-muted mb-2">$ ls ./projects/ --shipped</p>
+          <pre className="text-fg-dim text-xs mb-4">
+{`┌──────────────────────────────────────────────────────────────┐
+│  PROJECTS                                                    │
+└──────────────────────────────────────────────────────────────┘`}
+          </pre>
+          <div className="pl-4 space-y-4">
+            {content.projects.map((project, index) => (
+              <div key={index}>
+                <p>
+                  <span className="text-muted">[{String(index + 1).padStart(2, '0')}]</span>{" "}
+                  <a
+                    href={project.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:bg-highlight px-1"
+                  >
+                    {project.title}
+                  </a>
+                </p>
+                <p className="text-muted text-xs pl-5">{project.summary}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         <div className="border-t border-border my-8"></div>
 
@@ -182,86 +224,47 @@ export default async function Home() {
 
         <div className="border-t border-border my-8"></div>
 
-        {/* Twitter Section */}
-        <section id="tweets" className="mb-8 scroll-mt-4">
-          <p className="text-muted mb-2">$ tail -f ./twitter/feed.log</p>
+        {/* Archive Section */}
+        <section id="archive" className="mb-8 scroll-mt-4">
+          <p className="text-muted mb-2">$ ls ./archive/ --web3-era</p>
           <pre className="text-fg-dim text-xs mb-4">
 {`┌──────────────────────────────────────────────────────────────┐
-│  @Beyourhuckberry                                            │
+│  ARCHIVE                                                     │
 └──────────────────────────────────────────────────────────────┘`}
           </pre>
-          <div className="pl-4 space-y-3">
-            {content.tweets.map((tweet, index) => (
-              <div key={index}>
-                <p>
-                  <span className="text-muted">&gt;</span>{" "}
-                  <a
-                    href={tweet.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="hover:bg-highlight px-1"
-                  >
-                    &quot;{tweet.text}&quot;
-                  </a>
-                </p>
-                <p className="text-muted text-xs pl-3">
-                  — {tweet.date}
-                </p>
+          <div className="pl-4 space-y-4">
+            <div>
+              <p>
+                <span className="text-muted">[01]</span>{" "}
+                <a href={content.archive.oncyber.url} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                  {content.archive.oncyber.title}
+                </a>
+              </p>
+              <p className="text-muted text-xs pl-5">{content.archive.oncyber.summary}</p>
+            </div>
+            <div>
+              <p>
+                <span className="text-muted">[02]</span>{" "}
+                <a href={content.archive.seize.url} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
+                  {content.archive.seize.title}
+                </a>
+              </p>
+              <p className="text-muted text-xs pl-5">{content.archive.seize.summary}</p>
+            </div>
+            <div className="flex items-center gap-4 pt-2">
+              <div className="border border-border p-2">
+                <Image
+                  src="/media/punk2845.png"
+                  alt="CryptoPunk #2845"
+                  width={80}
+                  height={80}
+                  className="pixelated"
+                  style={{ imageRendering: "pixelated" }}
+                />
               </div>
-            ))}
-            <p className="mt-4">
-              <span className="text-muted">$</span>{" "}
-              <a href={content.links.twitter} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                follow @Beyourhuckberry
-              </a>
-            </p>
-          </div>
-        </section>
-
-        <div className="border-t border-border my-8"></div>
-
-        {/* Museum Section */}
-        <section id="museum" className="mb-8 scroll-mt-4">
-          <p className="text-muted mb-2">$ ./museum --launch</p>
-          <pre className="text-fg-dim text-xs mb-4">
-{`┌──────────────────────────────────────────────────────────────┐
-│  3D DIGITAL MUSEUM                                           │
-└──────────────────────────────────────────────────────────────┘`}
-          </pre>
-          <div className="pl-4">
-            <p className="mb-2">
-              <span className="text-fg">{content.oncyber.title}</span>
-            </p>
-            <p className="text-muted text-sm mb-4">
-              {content.oncyber.summary}
-            </p>
-            <p>
-              <span className="text-muted">$</span>{" "}
-              <a href={content.oncyber.url} target="_blank" rel="noopener noreferrer" className="hover:bg-highlight px-1">
-                enter museum
-              </a>
-            </p>
-          </div>
-        </section>
-
-        <div className="border-t border-border my-8"></div>
-
-        {/* CryptoPunk */}
-        <section className="mb-8">
-          <p className="text-muted mb-4">$ cat ./identity/punk.png</p>
-          <div className="flex justify-center">
-            <div className="border border-border p-2">
-              <Image
-                src="/media/punk2845.png"
-                alt="CryptoPunk #2845"
-                width={120}
-                height={120}
-                className="pixelated"
-                style={{ imageRendering: "pixelated" }}
-              />
+              <p className="text-muted text-xs">CryptoPunk #2845</p>
             </div>
           </div>
-          <p className="text-center text-muted text-xs mt-3">CryptoPunk #2845</p>
         </section>
 
         <div className="border-t border-border my-8"></div>
@@ -274,7 +277,7 @@ export default async function Home() {
             <span className="text-fg-dim">───────────────────────────────────────</span>
           </p>
           <p className="mt-2">
-            © 2025 Erik Huckle | Built with Next.js
+            © 2026 Erik Huckle | Built with Next.js
           </p>
           <p className="mt-1">
             <span className="cursor">█</span>

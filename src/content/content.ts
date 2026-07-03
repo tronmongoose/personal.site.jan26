@@ -1,16 +1,39 @@
 export const content = {
   profile: {
     name: "Erik Huckle",
-    tagline: "Writer, creator, and digital explorer. Building at the intersection of technology and creativity."
+    tagline: "Product leader building agent infrastructure. VP Product at ConductorOne."
   },
+  now: [
+    "VP Product at ConductorOne. Identity security for humans and AI agents.",
+    "Founder, Jerboa AI. Agent deployments for small and mid-size businesses.",
+    "Publishing weekly at longliveagents.dev. An agent-run newsletter on agent operations.",
+    "Building in public on YouTube: Erik Builds with AI."
+  ],
   links: {
-    medium: "https://erik-huckle.medium.com/",
     linkedin: "https://www.linkedin.com/in/erik-huckle",
+    github: "https://github.com/tronmongoose",
+    longliveagents: "https://longliveagents.dev",
+    medium: "https://erik-huckle.medium.com/",
     twitter: "https://x.com/Beyourhuckberry",
-    oncyber: "https://oncyber.io/@ctspacepod",
-    seize: "https://6529.io/CryptoTron72",
     youtube: "https://www.youtube.com/@ErikBuildswithAI"
   },
+  projects: [
+    {
+      title: "longliveagents.dev",
+      url: "https://longliveagents.dev",
+      summary: "Weekly newsletter researched, written, and published by an autonomous agent pipeline. Zero human gate since June 2026."
+    },
+    {
+      title: "nemoclaw",
+      url: "https://github.com/tronmongoose/nemoclaw-smb",
+      summary: "Governed autonomy for short-term-rental operations. Hackathon build: an agent coordinates turnovers and stalled tasks under policy control."
+    },
+    {
+      title: "this site",
+      url: "https://github.com/tronmongoose/personal.site.jan26",
+      summary: "Terminal-themed Next.js portfolio. The weekly digest section publishes from an autonomous agent pipeline."
+    }
+  ],
   writing: {
     rss: "https://medium.com/feed/@erik-huckle",
     curated: [
@@ -18,31 +41,19 @@ export const content = {
         title: "B2B AI Security Agents — Request for Startup",
         url: "https://erik-huckle.medium.com/b2b-ai-security-agents-request-for-startup-02fa255e2968",
         date: "2024-12-29",
-        excerpt: "Startup I think should exist in the world."
+        excerpt: "A startup I think should exist in the world."
+      },
+      {
+        title: "It’s Time to Change How We Think About Collaboration",
+        url: "https://erik-huckle.medium.com/its-time-to-change-how-we-think-about-collaboration-eaa1f94285e6",
+        date: "2020-03-12",
+        excerpt: "Collaborating across a distributed ledger, a little before its time."
       },
       {
         title: "The Action Oriented Citizen: Civic Participation",
         url: "https://erik-huckle.medium.com/the-action-oriented-citizen-civic-participation-3a13f3ec0ffe",
         date: "2022-06-07",
         excerpt: "Exploring local civic involvement."
-      },
-      {
-        title: "Is It Worth Spending Money to Explore Space?",
-        url: "https://erik-huckle.medium.com/is-it-worth-spending-money-to-explore-space-c67cfd0556ae",
-        date: "2018-11-27",
-        excerpt: "The cost of Innovation and doing big things."
-      },
-      {
-        title: "It’s Time to Change How We Think About Collaboration",
-        url: "https://erik-huckle.medium.com/its-time-to-change-how-we-think-about-collaboration-eaa1f94285e6",
-        date: "2020-03-12",
-        excerpt: "Collaborating across a distributed ledger (little before its time :) )."
-      },
-      {
-        title: "Can Bitcoin Be Broken With Quantum Computing?",
-        url: "https://erik-huckle.medium.com/can-bitcoin-be-broken-with-quantum-computing-e54d394bea12",
-        date: "2018-04-10",
-        excerpt: "Brief deep dive into Quantum Computing."
       }
     ]
   },
@@ -62,23 +73,18 @@ export const content = {
       thumbnail: "/media/linkedin/post2.svg"
     },
   ],
-  tweets: [
-    {
-      text: "Launching my Youtube channel.",
-      url: "https://x.com/Beyourhuckberry/status/1933172391951352066?s=20",
-      date: "2025-06-12"
+  archive: {
+    oncyber: {
+      title: "Erik Huckle's Digital Museum",
+      url: "https://oncyber.io/@ctspacepod",
+      thumbnail: "/media/oncyber/cover.svg",
+      summary: "An immersive 3D space from my web3 era. Digital art and interactive experiments."
     },
-    {
-      text: "First AI Agent Attempt for Coinbase Hackathon.",
-      url: "https://x.com/Beyourhuckberry/status/1937930630920343806?s=20",
-      date: "2025-06-25"
+    seize: {
+      title: "6529 profile",
+      url: "https://6529.io/CryptoTron72",
+      summary: "CryptoTron72 on 6529."
     }
-  ],
-  oncyber: {
-    title: "Erik Huckle's Digital Museum",
-    url: "https://oncyber.io/@ctspacepod",
-    thumbnail: "/media/oncyber/cover.svg",
-    summary: "An immersive 3D space showcasing digital art, creative experiments, and interactive experiences."
   }
 } as const;
 
